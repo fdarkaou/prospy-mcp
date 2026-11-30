@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.prospy/mcp",
+  "description": "Remote MCP server for B2B social listening, AI buying-intent lead discovery, live thread dossiers with subreddit rules, Google-ranking threads, and LLM citation gaps across 12 public platforms.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/fdarkaou/prospy-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://prospy.io",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://prospy.io/api/mcp"
+    }
+  ]
+}
