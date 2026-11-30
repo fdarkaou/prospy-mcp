@@ -1,0 +1,23 @@
+{
+  "name": "prospy",
+  "version": "1.0.0",
+  "description": "Social listening, AI buying-intent lead discovery, live thread dossiers with subreddit rules, Google-ranking thread alerts, and AI citation gap tracking across 12 public platforms via Prospy MCP.",
+  "author": {
+    "name": "FD Digital (Prospy)",
+    "url": "https://prospy.io"
+  },
+  "homepage": "https://prospy.io/mcp",
+  "repository": "https://github.com/fdarkaou/prospy-mcp",
+  "license": "MIT",
+  "keywords": [
+    "social-listening",
+    "reddit",
+    "lead-generation",
+    "seo",
+    "geo",
+    "ai-visibility",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

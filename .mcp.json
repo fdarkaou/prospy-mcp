@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prospy": {
+      "type": "http",
+      "url": "https://prospy.io/api/mcp"
+    }
+  }
+}
