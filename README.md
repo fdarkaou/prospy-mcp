@@ -1,5 +1,7 @@
 # Prospy MCP Server
 
+[![Prospy MCP connector](https://glama.ai/mcp/connectors/io.prospy/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.prospy/mcp)
+
 Official remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[Prospy](https://prospy.io)** — social listening, AI buying-intent lead discovery, live thread dossiers, Google-ranking thread alerts, and AI search visibility (GEO) across **12 public platforms**.
 
 - **Remote MCP Endpoint (Streamable HTTP):** `https://prospy.io/api/mcp`
