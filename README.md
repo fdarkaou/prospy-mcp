@@ -1,6 +1,7 @@
 # Prospy MCP Server
 
 [![Prospy MCP connector](https://glama.ai/mcp/connectors/io.prospy/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.prospy/mcp)
+[![fdarkaou/prospy-mcp MCP server](https://glama.ai/mcp/servers/fdarkaou/prospy-mcp/badges/score.svg)](https://glama.ai/mcp/servers/fdarkaou/prospy-mcp)
 
 Official remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[Prospy](https://prospy.io/mcp)**: social listening, AI buying-intent lead discovery, live thread dossiers, Google-ranking thread alerts, and AI search visibility (GEO) across **12 public platforms**.
 
@@ -80,6 +81,13 @@ Create an API key (`read` or `full` scope) in Prospy under **Settings → API ke
 - **OAuth Protected Resource Metadata:** `https://prospy.io/.well-known/oauth-protected-resource/api/mcp`
 - **OAuth Authorization Server Metadata:** `https://prospy.io/.well-known/oauth-authorization-server`
 - **MCP Discovery Manifest:** `https://prospy.io/.well-known/mcp.json`
+
+## Try on Glama
+
+View the [Prospy MCP Server listing on Glama](https://glama.ai/mcp/servers/fdarkaou/prospy-mcp) (and the [hosted connector page](https://glama.ai/mcp/connectors/io.prospy/mcp)) to:
+
+- Browse available tools and inspect the server quality score
+- Test the server online with [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## License
 
