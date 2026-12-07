@@ -2,11 +2,13 @@
 
 [![Prospy MCP connector](https://glama.ai/mcp/connectors/io.prospy/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.prospy/mcp)
 
-Official remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[Prospy](https://prospy.io)** — social listening, AI buying-intent lead discovery, live thread dossiers, Google-ranking thread alerts, and AI search visibility (GEO) across **12 public platforms**.
+Official remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for **[Prospy](https://prospy.io/mcp)**: social listening, AI buying-intent lead discovery, live thread dossiers, Google-ranking thread alerts, and AI search visibility (GEO) across **12 public platforms**.
 
+- **MCP Overview & Setup:** [prospy.io/mcp](https://prospy.io/mcp)
 - **Remote MCP Endpoint (Streamable HTTP):** `https://prospy.io/api/mcp`
 - **Discovery Manifest:** `https://prospy.io/.well-known/mcp.json`
-- **Documentation:** [prospy.io/docs/mcp](https://prospy.io/docs/mcp)
+- **Technical Documentation:** [prospy.io/docs/mcp](https://prospy.io/docs/mcp)
+- **Pricing & Plans:** [prospy.io/pricing](https://prospy.io/pricing)
 - **Website:** [prospy.io](https://prospy.io)
 - **Trust & Security:** [prospy.io/is-prospy-legit](https://prospy.io/is-prospy-legit)
 
@@ -81,4 +83,4 @@ Create an API key (`read` or `full` scope) in Prospy under **Settings → API ke
 
 ## License
 
-MIT — © FD Digital (`https://prospy.io`)
+MIT - © FD Digital (`https://prospy.io`)

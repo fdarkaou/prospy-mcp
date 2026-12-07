@@ -8,7 +8,7 @@
     "source": "github"
   },
   "version": "1.0.0",
-  "websiteUrl": "https://prospy.io",
+  "websiteUrl": "https://prospy.io/mcp",
   "remotes": [
     {
       "type": "streamable-http",
